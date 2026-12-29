@@ -1,0 +1,13 @@
+# Зависимости
+node_modules
+# Результаты сборки и тестов
+dist
+build
+coverage
+# Lock-файлы
+pnpm-lock.yaml
+package-lock.json
+yarn.lock
+# Сгенерированный код
+*.gen.*
+*.min.*

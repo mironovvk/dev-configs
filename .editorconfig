@@ -1,0 +1,19 @@
+root = true
+
+[*]
+# Кодировка файлов
+charset = utf-8
+# Переводы строк LF
+end_of_line = lf
+# Отступы пробелами
+indent_style = space
+# Размер отступа
+indent_size = 2
+# Пустая строка в конце файла
+insert_final_newline = true
+# Убирать пробелы в конце строк
+trim_trailing_whitespace = true
+
+[*.md]
+# В Markdown пробелы в конце строки имеют значение
+trim_trailing_whitespace = false

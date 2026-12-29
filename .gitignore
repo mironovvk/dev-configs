@@ -1,0 +1,34 @@
+# Зависимости
+node_modules/
+
+# Результаты сборки
+dist/
+build/
+out/
+.next/
+
+# Кеши
+.cache/
+.turbo/
+.eslintcache
+.stylelintcache
+*.tsbuildinfo
+
+# Тесты
+coverage/
+
+# Переменные окружения и секреты
+.env
+.env.*
+# Пример переменных остаётся в репозитории
+!.env.example
+
+# Логи
+*.log
+
+# Файлы систем и редакторов
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json

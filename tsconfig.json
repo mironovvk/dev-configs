@@ -1,0 +1,43 @@
+{
+  "compilerOptions": {
+    // Все основные строгие проверки
+    "strict": true,
+    // Элемент массива по индексу может быть undefined
+    "noUncheckedIndexedAccess": true,
+    // Переопределение метода только со словом override
+    "noImplicitOverride": true,
+    // Запрещает случайный провал в следующий case
+    "noFallthroughCasesInSwitch": true,
+
+    // Версия JavaScript на выходе
+    "target": "ES2023",
+    // Доступные API: язык и браузер
+    "lib": ["ES2023", "DOM", "DOM.Iterable"],
+    // JSX без import React
+    "jsx": "react-jsx",
+    // Импорты обрабатывает сборщик
+    "module": "preserve",
+    // Поиск модулей как у сборщиков
+    "moduleResolution": "bundler",
+    // Каждый файл считается модулем
+    "moduleDetection": "force",
+    // Разрешает импорт JSON
+    "resolveJsonModule": true,
+    // Типы нужно импортировать через import type
+    "verbatimModuleSyntax": true,
+    // Каждый файл должен собираться отдельно
+    "isolatedModules": true,
+
+    // Не проверять файлы .d.ts
+    "skipLibCheck": true,
+    // Только проверка типов, без сборки
+    "noEmit": true,
+
+    // Алиас @/ ведёт в папку src
+    "paths": {
+      "@/*": ["./src/*"]
+    },
+  },
+  // Какие файлы проверять
+  "include": ["src", "*.ts"]
+}
