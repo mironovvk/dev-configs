@@ -15,6 +15,18 @@
 | `.prettierignore` | что не форматировать |
 | `.gitignore` | что не коммитить |
 
+## Установка
+
+Скопируйте нужные файлы в корень проекта и установите зависимости:
+
+```bash
+pnpm add -D eslint@^10.4 @eslint/js typescript@~6.0 typescript-eslint \
+  eslint-config-prettier eslint-plugin-import-x eslint-plugin-react-hooks \
+  eslint-plugin-jsx-a11y-x @eslint-react/eslint-plugin globals \
+  prettier stylelint stylelint-config-standard \
+  @commitlint/cli @commitlint/config-conventional
+```
+
 ## Коммиты
 
 Формат: `тип: описание` или `тип(область): описание`.
